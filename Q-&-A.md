@@ -15,6 +15,6 @@ A: AudioScript is made with Qt, and uses Qt library and a Qt automated build too
 Until I have provided a convenient way to build code, I recommend installing Qt Creator
 with the Qt libraries [here](https://www1.qt.io/download-open-source/). Once you have cloned
 AudioScript to a directory of your choice, open it in Qt Creator by choosing `File -> Open File
-or Project... -> \<your directory\>/AudioScript.pro`.
+or Project... -> <your directory>/AudioScript.pro`.
 
 Once the project is open, simply select `Build -> Run` or the green Run button in the bottom left corner.
